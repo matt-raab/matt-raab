@@ -60,3 +60,13 @@ html[data-theme="dark"] .portfolio-modern { --p-blue:#a8b7ff; --p-ink:#f3f4f6; -
     position: static;
   }
 }
+
+.park-story .story-chapter:not(:has(.story-visual)) {
+  display: block;
+  min-height: auto;
+  max-width: 75ch;
+}
+.park-story .story-visual img {
+  max-height: 45vh;
+  object-fit: contain;
+}
