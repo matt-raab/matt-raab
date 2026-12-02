@@ -19,4 +19,8 @@ I chose a backyard as a practical setting where children living in single-family
 
 The design supports children aged 6–18 through five distinct areas, including pollinator habitat, small trails, private areas for independent play, a shaded pergola, a firepit, and spaces for growing vegetables and composting. The goal was to combine exploration, reflection, social connection, and hands-on learning.
 
-[View the original project on mattdraab.com](https://mattdraab.com/)
+## Project materials
+
+[![backyard design — project graphic 1]({{ '/assets/original/thumbnails/backyard.png' | relative_url | replace: ' ', '%20' }})]({{ '/assets/original/thumbnails/backyard.png' | relative_url | replace: ' ', '%20' }})
+
+[All projects]({{ '/projects/' | relative_url }})
