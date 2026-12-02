@@ -19,4 +19,16 @@ Neighborhood change raised questions about gentrification and the ability of lon
 
 I evaluated Chicago's Affordable Requirements Ordinance alongside Opportunity Zone incentives and the Low-Income Housing Tax Credit. I developed a policy proposal intended to expand opportunities for residents to stay while making use of available development incentives.
 
-[View the original project on mattdraab.com](https://mattdraab.com/)
+## Project materials
+
+[![housing affordability — project graphic 1]({{ '/assets/original/story map/nws/chart_demographic_change.png' | relative_url | replace: ' ', '%20' }})]({{ '/assets/original/story map/nws/chart_demographic_change.png' | relative_url | replace: ' ', '%20' }})
+
+[![housing affordability — project graphic 2]({{ '/assets/original/story map/nws/income.png' | relative_url | replace: ' ', '%20' }})]({{ '/assets/original/story map/nws/income.png' | relative_url | replace: ' ', '%20' }})
+
+[![housing affordability — project graphic 3]({{ '/assets/original/story map/nws/poverty.png' | relative_url | replace: ' ', '%20' }})]({{ '/assets/original/story map/nws/poverty.png' | relative_url | replace: ' ', '%20' }})
+
+[![housing affordability — project graphic 4]({{ '/assets/original/story map/nws/rent.png' | relative_url | replace: ' ', '%20' }})]({{ '/assets/original/story map/nws/rent.png' | relative_url | replace: ' ', '%20' }})
+
+[![housing affordability — project graphic 5]({{ '/assets/original/story map/nws/vacant_lots.png' | relative_url | replace: ' ', '%20' }})]({{ '/assets/original/story map/nws/vacant_lots.png' | relative_url | replace: ' ', '%20' }})
+
+[All projects]({{ '/projects/' | relative_url }})
