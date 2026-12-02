@@ -19,4 +19,10 @@ Children who receive free or reduced-price meals during the school year can face
 
 The team coordinated twice-weekly deliveries over approximately two months. Local churches offered kitchen space that shortened transport distances for perishable foods. The program delivered meals to **157 children** for most of the summer weeks.
 
-[View the original project on mattdraab.com](https://mattdraab.com/)
+## Project materials
+
+[![summer meals — project graphic 1]({{ '/assets/original/thumbnails/dchd_sun-meals.png' | relative_url | replace: ' ', '%20' }})]({{ '/assets/original/thumbnails/dchd_sun-meals.png' | relative_url | replace: ' ', '%20' }})
+
+[![summer meals — project graphic 2]({{ '/assets/original/thumbnails/sun-meals2.png' | relative_url | replace: ' ', '%20' }})]({{ '/assets/original/thumbnails/sun-meals2.png' | relative_url | replace: ' ', '%20' }})
+
+[All projects]({{ '/projects/' | relative_url }})
