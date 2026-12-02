@@ -101,7 +101,7 @@ posts_in_search: true
 bib_search: true
 
 # Dimensions
-max_width: 1180px
+max_width: 930px
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
