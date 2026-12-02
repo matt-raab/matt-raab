@@ -14,7 +14,7 @@ category: planning
   <p>A GIS analysis to determine how accessible Champaign-Urbana parks are for local youth and identify potential new park locations.</p>
   <p>Matt Raab - Master of Urban Planning Candidate</p>
   <p>February 1, 2025</p>
-  <div class="story-chapters">
+  <div class="story-chapters park-story">
     <section class="story-chapter" id="section-1">
       <div>
         <h2>Introduction</h2>
@@ -64,16 +64,25 @@ category: planning
         <h2>Methods Summary</h2>
         <p>Files for the location of parks and the layout of streets were obtained from the Champaign County GIS Consortium’s data package available on the UIUC Webstore. Maps were also created to show the zoning of the proposed park locations on the Champaign County GIS Consortium’s interactive map because shapefiles for zoning were not available.</p>
       </div>
+      <figure class="story-visual">
+        <img src="{{ '/assets/original/story map/ccgisc_logo.png' | relative_url | replace: ' ', '%20' }}" alt="Champaign County GIS Consortium logo" loading="lazy">
+      </figure>
     </section>
     <section class="story-chapter" id="section-10">
       <div>
         <p>The coordinates for the population mean center of each census tract were obtained from the United States Census Bureau’s website.</p>
       </div>
+      <figure class="story-visual">
+        <img src="{{ '/assets/original/story map/U.S._Census_Bureau_logo_post-2011.svg.png' | relative_url | replace: ' ', '%20' }}" alt="United States Census Bureau logo" loading="lazy">
+      </figure>
     </section>
     <section class="story-chapter" id="section-11">
       <div>
         <p>Finally, data for displaying how many children live in each census tract was downloaded from the Centers for Disease Control and Prevention as part of their Social Vulnerability Index (SVI) database.</p>
       </div>
+      <figure class="story-visual">
+        <img src="{{ '/assets/original/story map/CDC_logo_2024.svg.png' | relative_url | replace: ' ', '%20' }}" alt="Centers for Disease Control and Prevention logo" loading="lazy">
+      </figure>
     </section>
     <section class="story-chapter" id="section-12">
       <div>
