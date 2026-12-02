@@ -23,4 +23,8 @@ Participants associated higher traffic speeds with feeling less safe, particular
 
 Among improvements selected in one survey question, **38%** were low-cost and minimally invasive to pavement. Of qualitatively identified improvements, **62%** met that description. Of 17 mapped points within an existing Safe Walking Routes Map area, 12 were outside the designated network, suggesting opportunities to extend or improve it.
 
-[View the original project on mattdraab.com](https://mattdraab.com/)
+## Project materials
+
+[![walking biking survey — project graphic 1]({{ '/assets/original/thumbnails/2025-09-02 09_35_15-Raab_Matt_Project.pdf - Adobe Acrobat (64-bit).png' | relative_url | replace: ' ', '%20' }})]({{ '/assets/original/thumbnails/2025-09-02 09_35_15-Raab_Matt_Project.pdf - Adobe Acrobat (64-bit).png' | relative_url | replace: ' ', '%20' }})
+
+[All projects]({{ '/projects/' | relative_url }})
