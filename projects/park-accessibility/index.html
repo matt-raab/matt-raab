@@ -1,10 +1,10 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Park accessibility in Champaign-Urbana | Matt Raab </title> <meta name="author" content="Matt Raab"> <meta name="description" content="Mapping gaps in a five-minute walking catchment and proposing pocket parks."> <meta name="keywords" content="urban planning, public health, GIS, spatial analysis, professional portfolio"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Park accessibility in Champaign-Urbana | Matt Raab </title> <meta name="author" content="Matt Raab"> <meta name="description" content="Mapping gaps in a ten-minute walking catchment and proposing pocket parks."> <meta name="keywords" content="urban planning, public health, GIS, spatial analysis, professional portfolio"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
   :root {
-    --max-content-width: 930px;
+    --max-content-width: 1180px;
   }
 </style> <link rel="stylesheet" href="/matt-raab/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/matt-raab/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%8C%BF&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/matt-raab/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://matt-raab.github.io/matt-raab/projects/park-accessibility/"> <script src="/matt-raab/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/matt-raab/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/matt-raab/"> Matt Raab </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/matt-raab/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/matt-raab/projects/">projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Park accessibility in Champaign-Urbana</h1> <p class="post-description">Mapping gaps in a five-minute walking catchment and proposing pocket parks.</p> </header> <article> <h2 id="context">Context</h2> <p>In a GIS course, I used Esri ArcGIS Pro to explore suitability and service-area analysis, drawing on my background in both urban planning and public health.</p> <h2 id="challenge">Challenge</h2> <p>Public parks can support mental health, physical activity, and community connection, but access to them varies across Champaign and Urbana.</p> <h2 id="approach-and-result">Approach and result</h2> <p>Using data from the Champaign County GIS Consortium, I mapped public parks within municipal boundaries and analyzed where residents lacked a park within a five-minute walk. I then identified vacant parcels in underserved areas as potential sites for pocket parks.</p> <p><a href="https://mattdraab.com/" rel="external nofollow noopener" target="_blank">View the original project on mattdraab.com</a></p> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Matt Raab. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  </script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/matt-raab/"> Matt Raab </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/matt-raab/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/matt-raab/projects/">Projects <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/matt-raab/cv/">Résumé </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Park accessibility in Champaign-Urbana</h1> <p class="post-description">Mapping gaps in a ten-minute walking catchment and proposing pocket parks.</p> </header> <article> <link rel="stylesheet" href="/matt-raab/assets/css/portfolio-modern.css"> <div class="portfolio-modern"> <h1>Park Walkability in Champaign-Urbana</h1> <p>A GIS analysis to determine how accessible Champaign-Urbana parks are for local youth and identify potential new park locations.</p> <p>Matt Raab - Master of Urban Planning Candidate</p> <p>February 1, 2025</p> <div class="story-chapters park-story"> <section class="story-chapter" id="section-1"> <div> <h2>Introduction</h2> <p>The Champaign and Urbana Park Districts have a long history of providing the community with quality parks for over a century.</p> </div> </section> <section class="story-chapter" id="section-2"> <div> <p>These spaces are where some of the community’s flagship events including Taste of Champaign-Urbana occur every year.</p> </div> </section> <section class="story-chapter" id="section-3"> <div> <p>With a vibrant community arts scene, these spaces are often used to support local musicians and artists; this provides the community with a point of pride and a shared sense of identity.</p> </div> </section> <section class="story-chapter" id="section-4"> <div> <p>At their essence, these spaces bring together community members for occasions that create lifelong memories.</p> </div> </section> <section class="story-chapter" id="section-5"> <div> <h2>Background</h2> <p>Over the past few decades, we have increasingly discovered how planners can design the built environment to positively impact human health at the community level. A key method of improving the health outcomes of a community is to design neighborhoods to be walkable so that people can increase their physical activity levels through walking, biking, and other methods of travel collectively known as active transportation. This topic is important to researchers as connections between public health and urban planning are increasingly being reconnected after decades of formalizing the fields as being separate from one another (Duhl &amp; Sanchez, 1999). The desire for walkable communities is also increasing among multiple generations of Americans, further justifying plans that realize this desire.</p> </div> </section> <section class="story-chapter" id="section-6"> <div> <p>Creating more walkable communities is also of interest to policymakers as research has shown that walkable urban areas make up only 1.2% of America’s 35 largest metropolitan areas but create 20% of the country's GDP.</p> </div> </section> <section class="story-chapter" id="section-7"> <div> <h2>Why A GIS Analysis?</h2> <p>Geographical Information Systems (GIS) are invaluable for identifying areas that are excelling in creating walkable spaces that promote park access for communities. It is also equally good at identifying which ones need more resources to create the walkable environments that less privileged communities deserve. It can be relatively easy to identify areas that are not as walkable compared to others simply by visually inspecting communities at the street level and by speaking with community members. GIS offers a means of creating a much more objective analysis of park accessibility in terms of walkability by allowing users to create maps that show walkability using well-sourced data. This allows for better decision-making and more precise allocation of resources to improve conditions of park accessibility.</p> </div> </section> <section class="story-chapter" id="section-8"> <div> <h2>Research Aims</h2> <ol> <li>Identify which parks that lie within the census tracts of the twin cities of Champaign, Illinois and Urbana, Illinois have the greatest number of children</li> <li>Identify the best route to get to the nearest park among the census tracts with the greatest number of children.</li> </ol> <p>The GIS technique used to find the answer to the first question is service area analysis and the technique to find the answer to the second question is closest facility analysis. These two analyses are both types of network analysis. Network analyses have many applications such as finding the most efficient route based on time or distance. Another use is to identify the closest facility of interest out of many options, such as the nearest park or grocery store.</p> </div> </section> <section class="story-chapter" id="section-9"> <div> <h2>Methods Summary</h2> <p>Files for the location of parks and the layout of streets were obtained from the Champaign County GIS Consortium’s data package available on the UIUC Webstore. Maps were also created to show the zoning of the proposed park locations on the Champaign County GIS Consortium’s interactive map because shapefiles for zoning were not available.</p> </div> <figure class="story-visual"> <img src="/matt-raab/assets/original/story%20map/ccgisc_logo.png" alt="Champaign County GIS Consortium logo" loading="lazy"> </figure> </section> <section class="story-chapter" id="section-10"> <div> <p>The coordinates for the population mean center of each census tract were obtained from the United States Census Bureau’s website.</p> </div> <figure class="story-visual"> <img src="/matt-raab/assets/original/story%20map/U.S._Census_Bureau_logo_post-2011.svg.png" alt="United States Census Bureau logo" loading="lazy"> </figure> </section> <section class="story-chapter" id="section-11"> <div> <p>Finally, data for displaying how many children live in each census tract was downloaded from the Centers for Disease Control and Prevention as part of their Social Vulnerability Index (SVI) database.</p> </div> <figure class="story-visual"> <img src="/matt-raab/assets/original/story%20map/CDC_logo_2024.svg.png" alt="Centers for Disease Control and Prevention logo" loading="lazy"> </figure> </section> <section class="story-chapter" id="section-12"> <div> <h2>Park Types</h2> <p>Parks included in the analysis were either neighborhood or community parks. Other park types were present in the park shapefile including greenways and special-use parks. While greenways can act as parks, they more commonly function as transportation routes due to the paved segments that allow people to pass through them easily when traveling to another destination. For this reason, this park type was not included.</p> </div> </section> <section class="story-chapter" id="section-13"> <div> <h2>Park Types Continued</h2> <p>Special-use parks such as dog parks were not included in the analysis because not all members of the public are equally likely to use this type of park.</p> </div> </section> <section class="story-chapter" id="section-14"> <div> <p>Service area analysis was used to determine the area for which a less than ten-minute walk was possible to reach each park. Using a ten-minute walk as the standard for park accessibility was chosen due to national support for this metric garnered by the 10-Minute Walk campaign, which has over 300 cities committed to making parks accessible to all citizens within a ten minute walk from their home.</p> </div> </section> <section class="story-chapter" id="section-15"> <div> <h2>Results</h2> <p>The parks that lay within the census tracts that had the greatest number of children were predominantly in northern and western Champaign along with eastern Urbana. Upon visually inspecting the map, one can see that some population mean centers fall within the 10- minute walk coverage of multiple parks while others only have one. Still, other population mean centers do not fall within the service area of any park. The routes in red are where infrastructure improvements to improve walkability would be justified to improve children’s safety. These improvements could look like putting in more sidewalks, increasing pedestrian crossing time at intersections, and putting new pedestrian crossings in mid-block where pedestrians may already cross albeit unsafely</p> </div> </section> <section class="story-chapter" id="section-16"> <div> <h2>New Park Criteria</h2> <p>There was also some opportunity to site new park locations to increase the park service area in Champaign. The criteria I used for identifying new park locations were as follows:</p> </div> </section> <section class="story-chapter" id="section-17"> <div> <h2>The land must already be vacant with no free-standing structures</h2> <p>To not displace people’s homes or their businesses.</p> </div> </section> <section class="story-chapter" id="section-18"> <div> <h2>The land must already be zoned for single-family or multifamily housing</h2> <p>To place a new park as close as possible to where people already live</p> </div> </section> <section class="story-chapter" id="section-19"> <div> <h2>The land must not be farmland</h2> <p>To limit growth sprawl and keep agricultural land in production with respect to the increasing value of land for food and bio-energy needs</p> </div> </section> <section class="story-chapter" id="section-20"> <div> <h2>Proposed Park Location #1</h2> <p>The first park was sited in northern Champaign on McKinley Avenue on a plot of single-family-zoned land that borders commercial zoning.</p> </div> </section> <section class="story-chapter" id="section-21"> <div> <p>At this first proposed park location is a population mean center that is close by but is largely cut off from this park by train tracks. To increase accessibility, a pedestrian train crossing could be implemented. A vacant plot of land does exist on the other side of the tracks but is zoned for light industrial use.</p> </div> </section> <section class="story-chapter" id="section-22"> <div> <h2>Proposed Park Location #2</h2> <p>The second park is in west-central Champaign on a plot of privately owned land zoned for single-family housing.</p> </div> </section> <section class="story-chapter" id="section-23"> <div> <p>The nearest population mean center falls just outside of the nearest service area so this additional park location would likely result in coverage for this population mean center. Another benefit of this location is that is on a U-shaped street so car traffic would likely be reduced to only those that live on the street directly across the street from the park. The proposed location is also surrounded by single-family-zoned housing</p> </div> </section> <section class="story-chapter" id="section-24"> <div> <h2>Limitations</h2> <p>A few difficulties presented themselves when finding new park locations. Areas that appeared to be vacant turned out to be subdivision retention ponds on closer inspection.</p> </div> </section> <section class="story-chapter" id="section-25"> <div> <p>Other areas in need of park coverage did have suitable land that was already used for other park types such as country clubs or dog parks.</p> </div> </section> <section class="story-chapter" id="section-26"> <div> <p>Another scenario occurred where a high density of mobile homes and trailer homes lacked park coverage but would have required expanding the Urbana municipal boundary to accommodate this.</p> </div> </section> <section class="story-chapter" id="section-27"> <div> <h2>Remarks</h2> <p>The results of the analysis benefit planners by showing what streets are justified in making improvements that promote walkability and safety. The service area analysis can benefit planners to see where the community’s needs are being adequately met in terms of park access and where there is a lack of equity. The proposed park locations can also act as starting points for having conversations about what the future of Champaign’s parks can look like.</p> </div> </section> <section class="story-chapter" id="section-28"> <div> <h2>Credits</h2> <p>Professor Fang Fang, PhD and Shiva Sheikfarshi (PhD Candidate &amp; TA) for the guidance and encouragement on this project idea and for inspiring me to create this written report and adapt it into an ArcGIS Storymap.</p> </div> </section> </div> <p><a href="/matt-raab/projects/">All projects</a></p> </div> </article> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Matt Raab. Urban planning · Public health · GIS · Energy resilience. Built with Jekyll and al-folio. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
@@ -23,48 +23,22 @@ ninja.data = [{
       window.location.href = "/matt-raab/";
     },
   },{id: "nav-projects",
-          title: "projects",
-          description: "Applied research and design projects across urban planning and public health.",
+          title: "Projects",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/matt-raab/projects/";
           },
-        },{id: "post-a-post-with-marimo-snippets",
+        },{id: "nav-résumé",
+          title: "Résumé",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/matt-raab/cv/";
+          },
+        },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
         
-          title: "a post with marimo snippets",
-        
-        description: "running Python in the browser with marimo",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2025/marimo/";
-          
-        },
-      },{id: "post-a-post-with-plotly-js",
-        
-          title: "a post with plotly.js",
-        
-        description: "this is what included plotly.js code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2025/plotly/";
-          
-        },
-      },{id: "post-a-post-with-image-galleries",
-        
-          title: "a post with image galleries",
-        
-        description: "this is what included image galleries could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2024/photo-gallery/";
-          
-        },
-      },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
-        
-          title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
         section: "Posts",
@@ -73,240 +47,9 @@ ninja.data = [{
             window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
           
         },
-      },{id: "post-a-post-with-tabs",
-        
-          title: "a post with tabs",
-        
-        description: "this is what included tabs in a post could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2024/tabs/";
-          
-        },
-      },{id: "post-a-post-with-typograms",
-        
-          title: "a post with typograms",
-        
-        description: "this is what included typograms code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2024/typograms/";
-          
-        },
-      },{id: "post-a-post-that-can-be-cited",
-        
-          title: "a post that can be cited",
-        
-        description: "this is what a post that can be cited looks like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2024/post-citation/";
-          
-        },
-      },{id: "post-a-post-with-pseudo-code",
-        
-          title: "a post with pseudo code",
-        
-        description: "this is what included pseudo code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2024/pseudocode/";
-          
-        },
-      },{id: "post-a-post-with-code-diff",
-        
-          title: "a post with code diff",
-        
-        description: "this is how you can display code diffs",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2024/code-diff/";
-          
-        },
-      },{id: "post-a-post-with-advanced-image-components",
-        
-          title: "a post with advanced image components",
-        
-        description: "this is what advanced image components could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2024/advanced-images/";
-          
-        },
-      },{id: "post-a-post-with-vega-lite",
-        
-          title: "a post with vega lite",
-        
-        description: "this is what included vega lite code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2024/vega-lite/";
-          
-        },
-      },{id: "post-a-post-with-geojson",
-        
-          title: "a post with geojson",
-        
-        description: "this is what included geojson code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2024/geojson-map/";
-          
-        },
-      },{id: "post-a-post-with-echarts",
-        
-          title: "a post with echarts",
-        
-        description: "this is what included echarts code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2024/echarts/";
-          
-        },
-      },{id: "post-a-post-with-chart-js",
-        
-          title: "a post with chart.js",
-        
-        description: "this is what included chart.js code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2024/chartjs/";
-          
-        },
-      },{id: "post-a-post-with-tikzjax",
-        
-          title: "a post with TikZJax",
-        
-        description: "this is what included TikZ code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2023/tikzjax/";
-          
-        },
-      },{id: "post-a-post-with-bibliography",
-        
-          title: "a post with bibliography",
-        
-        description: "an example of a blog post with bibliography",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2023/post-bibliography/";
-          
-        },
-      },{id: "post-a-post-with-jupyter-notebook",
-        
-          title: "a post with jupyter notebook",
-        
-        description: "an example of a blog post with jupyter notebook",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2023/jupyter-notebook/";
-          
-        },
-      },{id: "post-a-post-with-custom-blockquotes",
-        
-          title: "a post with custom blockquotes",
-        
-        description: "an example of a blog post with custom blockquotes",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2023/custom-blockquotes/";
-          
-        },
-      },{id: "post-a-post-with-table-of-contents-on-a-sidebar",
-        
-          title: "a post with table of contents on a sidebar",
-        
-        description: "an example of a blog post with table of contents on a sidebar",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2023/sidebar-table-of-contents/";
-          
-        },
-      },{id: "post-a-post-with-audios",
-        
-          title: "a post with audios",
-        
-        description: "this is what included audios could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2023/audios/";
-          
-        },
-      },{id: "post-a-post-with-videos",
-        
-          title: "a post with videos",
-        
-        description: "this is what included videos could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2023/videos/";
-          
-        },
-      },{id: "post-displaying-beautiful-interactive-tables",
-        
-          title: "displaying beautiful interactive tables",
-        
-        description: "an example of how to use interactive tables in al-folio",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2023/tables/";
-          
-        },
-      },{id: "post-a-post-with-table-of-contents",
-        
-          title: "a post with table of contents",
-        
-        description: "an example of a blog post with table of contents",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2023/table-of-contents/";
-          
-        },
-      },{id: "post-a-post-with-giscus-comments",
-        
-          title: "a post with giscus comments",
-        
-        description: "an example of a blog post with giscus comments",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2022/giscus-comments/";
-          
-        },
-      },{id: "post-یک-نوشتهٔ-راست-چین",
-        
-          title: "یک نوشتهٔ راست‌چین",
-        
-        description: "نمونه‌ای از پشتیبانی زبان‌های راست‌چین",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2022/rtl/";
-          
-        },
       },{id: "post-displaying-external-posts-on-your-al-folio-blog",
         
-          title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "",
         section: "Posts",
@@ -315,128 +58,13 @@ ninja.data = [{
             window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
           
         },
-      },{id: "post-a-post-with-redirect",
-        
-          title: "a post with redirect",
-        
-        description: "you can also redirect to assets like pdf",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/assets/pdf/example_pdf.pdf";
-          
-        },
-      },{id: "post-a-post-with-diagrams",
-        
-          title: "a post with diagrams",
-        
-        description: "an example of a blog post with diagrams",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2021/diagrams/";
-          
-        },
-      },{id: "post-a-distill-style-blog-post",
-        
-          title: "a distill-style blog post",
-        
-        description: "an example of a distill-style blog post and main elements",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2021/distill/";
-          
-        },
-      },{id: "post-a-post-with-twitter",
-        
-          title: "a post with twitter",
-        
-        description: "an example of a blog post with twitter",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2020/twitter/";
-          
-        },
-      },{id: "post-a-post-with-disqus-comments",
-        
-          title: "a post with disqus comments",
-        
-        description: "an example of a blog post with disqus comments",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2015/disqus-comments/";
-          
-        },
-      },{id: "post-a-post-with-math",
-        
-          title: "a post with math",
-        
-        description: "an example of a blog post with some math",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2015/math/";
-          
-        },
-      },{id: "post-a-post-with-code",
-        
-          title: "a post with code",
-        
-        description: "an example of a blog post with some code",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2015/code/";
-          
-        },
-      },{id: "post-a-post-with-images",
-        
-          title: "a post with images",
-        
-        description: "this is what included images could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2015/images/";
-          
-        },
-      },{id: "post-a-post-with-formatting-and-links",
-        
-          title: "a post with formatting and links",
-        
-        description: "march & april, looking forward to summer",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/matt-raab/blog/2015/formatting-and-links/";
-          
-        },
-      },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/matt-raab/books/the_godfather/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
-          description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/matt-raab/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! <img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20"> <img class="emoji" title=":smile:" alt=":smile:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f604.png" height="20" width="20">',
-          description: "",
-          section: "News",},{id: "projects-nature-oriented-backyard-design",
+      },{id: "projects-nature-oriented-backyard-design",
           title: 'Nature-oriented backyard design',
-          description: "An outdoor space designed to support children's play, learning, and restoration.",
+          description: "An outdoor space designed to support children&#39;s play, learning, and restoration.",
           section: "Projects",handler: () => {
               window.location.href = "/matt-raab/projects/backyard-design/";
             },},{id: "projects-housing-affordability-in-chicago-39-s-near-west-side",
-          title: 'Housing affordability in Chicago&#39;s Near West Side',
+          title: 'Housing affordability in Chicago&amp;#39;s Near West Side',
           description: "An R-informed policy proposal addressing displacement and attainable housing.",
           section: "Projects",handler: () => {
               window.location.href = "/matt-raab/projects/housing-affordability/";
@@ -447,7 +75,7 @@ ninja.data = [{
               window.location.href = "/matt-raab/projects/infill-development/";
             },},{id: "projects-park-accessibility-in-champaign-urbana",
           title: 'Park accessibility in Champaign-Urbana',
-          description: "Mapping gaps in a five-minute walking catchment and proposing pocket parks.",
+          description: "Mapping gaps in a ten-minute walking catchment and proposing pocket parks.",
           section: "Projects",handler: () => {
               window.location.href = "/matt-raab/projects/park-accessibility/";
             },},{id: "projects-summer-meals-health-communication-flyers",
