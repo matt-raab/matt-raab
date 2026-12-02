@@ -19,4 +19,10 @@ Health information can be hard to access or understand, and families may hesitat
 
 I redesigned flyers with clearer graphics and a more contemporary layout. The materials described health department services and were distributed discreetly alongside the meal deliveries.
 
-[View the original project on mattdraab.com](https://mattdraab.com/)
+## Project materials
+
+[![summer meals outreach — project graphic 1]({{ '/assets/original/thumbnails/dchd_flyers.png' | relative_url | replace: ' ', '%20' }})]({{ '/assets/original/thumbnails/dchd_flyers.png' | relative_url | replace: ' ', '%20' }})
+
+[![summer meals outreach — project graphic 2]({{ '/assets/original/thumbnails/flyers.png' | relative_url | replace: ' ', '%20' }})]({{ '/assets/original/thumbnails/flyers.png' | relative_url | replace: ' ', '%20' }})
+
+[All projects]({{ '/projects/' | relative_url }})
