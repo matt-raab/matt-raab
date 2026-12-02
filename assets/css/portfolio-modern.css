@@ -17,3 +17,46 @@ html[data-theme="dark"] .portfolio-modern { --p-blue:#a8b7ff; --p-ink:#f3f4f6; -
 .portfolio-card div {padding:1rem;}.portfolio-card h3 {font-size:1.15rem;}.portfolio-card p {font-size:.9rem;}
 .portfolio-about {margin-top:3rem;max-width:70ch;}
 @media(max-width:700px){.portfolio-hero,.portfolio-grid{grid-template-columns:1fr;}.portfolio-portrait{max-width:340px;}}
+
+
+.story-chapters {
+  display: grid;
+  gap: 2rem;
+}
+.story-chapter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: 2rem;
+  min-height: 75vh;
+  align-items: center;
+  border-top: 2px solid var(--p-coral);
+  padding: 2rem 0;
+}
+.story-visual {
+  position: sticky;
+  top: 100px;
+  margin: 0;
+  align-self: start;
+}
+.story-visual img {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+.story-visual figcaption {
+  font-size: 0.85rem;
+  padding-top: 0.7rem;
+}
+.story-chapter h2 {
+  font-size: clamp(1.5rem, 3vw, 2.6rem);
+}
+@media (max-width: 760px) {
+  .story-chapter {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .story-visual {
+    position: static;
+  }
+}
