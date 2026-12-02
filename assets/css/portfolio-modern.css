@@ -1,0 +1,72 @@
+.portfolio-modern { --p-blue:#1534ed; --p-coral:#ff7156; --p-ink:#111827; --p-bg:#faf7f2; color:var(--p-ink); background:var(--p-bg); padding:clamp(16px,3vw,44px); border-radius:8px; }
+html[data-theme="dark"] .portfolio-modern { --p-blue:#a8b7ff; --p-ink:#f3f4f6; --p-bg:#171c26; }
+.portfolio-modern h1,.portfolio-modern h2,.portfolio-modern h3 {color:var(--p-ink); font-weight:750; letter-spacing:-.035em;}
+.portfolio-hero {display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:1rem 0 3rem;}
+.portfolio-kicker {font-size:.75rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;}
+.portfolio-modern h1 {font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.04;margin:1rem 0;}
+.portfolio-modern h1 span,.portfolio-modern a {color:var(--p-blue);}
+.portfolio-actions {display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem;}
+.portfolio-actions a {padding:.7rem 1rem;border:1px solid var(--p-blue);border-radius:4px;font-weight:700;text-decoration:none;}
+.portfolio-actions .portfolio-primary {background:var(--p-blue);color:var(--p-bg);}
+.portfolio-portrait {border-left:8px solid var(--p-blue);border-bottom:8px solid var(--p-coral);overflow:hidden;}
+.portfolio-portrait img {display:block;width:100%;height:auto;}
+.portfolio-featured {border-top:3px solid var(--p-coral);padding-top:1.5rem;}
+.portfolio-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem;}
+.portfolio-card {display:block;border:1px solid #8885;border-radius:8px;overflow:hidden;text-decoration:none!important;color:var(--p-ink)!important;}
+.portfolio-card img {width:100%;aspect-ratio:16/10;object-fit:cover;display:block;}
+.portfolio-card div {padding:1rem;}.portfolio-card h3 {font-size:1.15rem;}.portfolio-card p {font-size:.9rem;}
+.portfolio-about {margin-top:3rem;max-width:70ch;}
+@media(max-width:700px){.portfolio-hero,.portfolio-grid{grid-template-columns:1fr;}.portfolio-portrait{max-width:340px;}}
+
+
+.story-chapters {
+  display: grid;
+  gap: 2rem;
+}
+.story-chapter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: 2rem;
+  min-height: 75vh;
+  align-items: center;
+  border-top: 2px solid var(--p-coral);
+  padding: 2rem 0;
+}
+.story-visual {
+  position: sticky;
+  top: 100px;
+  margin: 0;
+  align-self: start;
+}
+.story-visual img {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+.story-visual figcaption {
+  font-size: 0.85rem;
+  padding-top: 0.7rem;
+}
+.story-chapter h2 {
+  font-size: clamp(1.5rem, 3vw, 2.6rem);
+}
+@media (max-width: 760px) {
+  .story-chapter {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .story-visual {
+    position: static;
+  }
+}
+
+.park-story .story-chapter:not(:has(.story-visual)) {
+  display: block;
+  min-height: auto;
+  max-width: 75ch;
+}
+.park-story .story-visual img {
+  max-height: 45vh;
+  object-fit: contain;
+}
